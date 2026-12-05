@@ -1,0 +1,50 @@
+dye_source,botanical_name,chromophore,variant,fiber_type,mordant,recommended_owf_pct,mordant_owf_pct,bath_temp_c,bath_time_min,optimal_ph,liquor_ratio,expected_shade,shade_hex,rgb_r,rgb_g,rgb_b,wash_fastness,light_fastness,rub_fastness,suitability_score,suitability_class,agro_waste_source
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Cotton,None (Direct),15,0,75,45,6.0,20,Bright Lemon Yellow,#F4D03F,244,208,63,2.5,2.0,3.5,68,Suitable (Mordant Needed),Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Cotton,Alum (Potash Alum),15,12,75,60,6.0,20,Golden Yellow,#E6B800,230,184,0,3.5,2.5,4.0,84,Highly Recommended,Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Cotton,Ferrous Sulfate (Iron),15,2,75,60,6.0,20,Olive Mustard,#8A8635,138,134,53,3.5,3.0,3.5,78,Suitable (Mordant Needed),Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Cotton,Tannin + Alum,15,10,80,60,5.8,20,Deep Saffron Gold,#D49B27,212,155,39,4.0,3.0,4.0,88,Highly Recommended,Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Silk,None (Direct),12,0,70,45,5.5,20,Warm Canary Yellow,#F7CA18,247,202,24,3.5,2.5,4.0,86,Highly Recommended,Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Silk,Alum (Potash Alum),12,10,70,45,5.5,20,Luminous Marigold,#E5A910,229,169,16,4.0,3.0,4.5,93,Highly Recommended,Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Silk,Ferrous Sulfate (Iron),12,1.5,70,45,5.5,20,Antique Moss Gold,#7D7A32,125,122,50,4.0,3.0,4.0,80,Suitable (Mordant Needed),Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Wool,None (Direct),12,0,75,45,5.2,25,Rich Ochre Yellow,#EAB826,234,184,38,3.5,2.5,4.0,85,Highly Recommended,Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Wool,Alum (Potash Alum),12,12,75,60,5.2,25,Deep Turmeric Gold,#D99B16,217,155,22,4.0,3.0,4.0,91,Highly Recommended,Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Wool,Ferrous Sulfate (Iron),12,2,75,60,5.5,25,Dark Olive Khaki,#6B6B2E,107,107,46,4.0,3.5,4.0,82,Suitable (Mordant Needed),Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Linen,Alum (Potash Alum),15,12,80,60,6.2,20,Soft Mustard Yellow,#DDB645,221,182,69,3.5,2.5,4.0,80,Suitable (Mordant Needed),Rhizome / Spice Processing
+Turmeric,Curcuma longa,Curcumin,Dried Rhizome,Polyester,None (Direct),20,0,90,60,6.0,20,Pale Cream Tint,#EFE6B8,239,230,184,1.5,1.5,2.5,24,Not Recommended,Rhizome / Spice Processing
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Cotton,None (Direct),25,0,85,60,6.5,20,Warm Beige Tan,#C8A37A,200,163,122,4.0,4.0,4.0,87,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Cotton,Alum (Potash Alum),25,12,85,60,6.2,20,Caramel Brown,#A46C3C,164,108,60,4.5,4.0,4.5,94,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Cotton,Ferrous Sulfate (Iron),25,2,85,60,6.0,20,Charcoal Slate Grey,#4D4A47,77,74,71,4.5,4.5,4.0,92,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Cotton,Tannin + Alum,25,10,85,60,6.0,20,Rich Cinnamon,#8D542E,141,84,46,4.5,4.5,4.5,95,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Silk,None (Direct),20,0,80,45,6.0,20,Champagne Biscuit,#C99E6F,201,158,111,4.0,4.0,4.5,90,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Silk,Alum (Potash Alum),20,10,80,45,5.8,20,Golden Amber Brown,#9F6735,159,103,53,4.5,4.5,4.5,95,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Silk,Ferrous Sulfate (Iron),20,1.5,80,45,6.0,20,Smoky Pewter Grey,#5A5753,90,87,83,4.5,4.5,4.0,91,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Wool,None (Direct),20,0,85,60,5.5,25,Toasted Walnut,#9C6F47,156,111,71,4.5,4.0,4.5,91,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Wool,Alum (Potash Alum),20,12,85,60,5.5,25,Deep Russet Brown,#7F4D2A,127,77,42,4.5,4.5,4.5,94,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Wool,Ferrous Sulfate (Iron),20,2,85,60,5.5,25,Espresso Charcoal,#3D3834,61,56,52,4.5,4.5,4.0,92,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Linen,Alum (Potash Alum),25,12,85,60,6.5,20,Oatmeal Caramel,#B08358,176,131,88,4.0,4.0,4.0,88,Highly Recommended,Food & Beverage Agro-Waste
+Tea Waste,Camellia sinensis,Tannins & Theaflavins,Spent Black Tea,Polyester,Alum (Potash Alum),25,12,90,60,6.5,20,Faint Greyish Buff,#D7CFC4,215,207,196,1.5,2.0,2.5,26,Not Recommended,Food & Beverage Agro-Waste
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Cotton,None (Direct),25,0,70,45,6.5,20,Soft Peach Apricot,#DC9668,220,150,104,2.5,3.0,3.5,64,Suitable (Mordant Needed),Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Cotton,Alum (Potash Alum),25,12,75,60,6.2,20,Warm Terracotta,#C46438,196,100,56,3.5,3.5,4.0,83,Suitable (Mordant Needed),Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Cotton,Ferrous Sulfate (Iron),25,2,75,60,6.0,20,Deep Umber Brown,#5B442A,91,68,42,4.0,4.0,4.0,85,Highly Recommended,Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Cotton,Tannin + Alum,25,10,75,60,6.0,20,Burnt Copper Rust,#B14E26,177,78,38,4.0,4.0,4.0,89,Highly Recommended,Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Silk,None (Direct),20,0,65,45,5.0,20,Vibrant Burnt Orange,#C95D28,201,93,40,4.0,3.5,4.5,91,Highly Recommended,Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Silk,Alum (Potash Alum),20,10,65,45,5.0,20,Rich Copper Amber,#B5491E,181,73,30,4.5,4.0,4.5,95,Highly Recommended,Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Silk,Ferrous Sulfate (Iron),20,1.5,70,45,5.2,20,Olive Bronze Brown,#5E4B28,94,75,40,4.5,4.0,4.0,88,Highly Recommended,Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Wool,None (Direct),20,0,70,60,4.8,25,Warm Rust Orange,#BE5224,190,82,36,4.0,4.0,4.0,92,Highly Recommended,Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Wool,Alum (Potash Alum),20,12,70,60,4.8,25,Deep Mahogany Rust,#9E3E1C,158,62,28,4.5,4.0,4.5,96,Highly Recommended,Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Wool,Ferrous Sulfate (Iron),20,2,75,60,5.0,25,Dark Forest Umber,#493B22,73,59,34,4.5,4.5,4.0,89,Highly Recommended,Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Linen,Tannin + Alum,25,10,75,60,6.2,20,Earthy Sienna,#B9643B,185,100,59,3.5,3.5,4.0,81,Suitable (Mordant Needed),Botanical Leaf Crop
+Henna,Lawsonia inermis,Lawsone,Dried Leaf Powder,Polyester,None (Direct),25,0,85,60,5.5,20,Pale Blush Tan,#E2C6B5,226,198,181,1.5,2.0,2.5,25,Not Recommended,Botanical Leaf Crop
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Cotton,None (Direct),30,0,80,45,6.5,20,Pale Honey Buff,#DBAF73,219,175,115,2.5,3.0,3.5,66,Suitable (Mordant Needed),Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Cotton,Alum (Potash Alum),30,12,80,60,6.2,20,Warm Copper Gold,#C87E22,200,126,34,4.0,3.5,4.0,89,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Cotton,Ferrous Sulfate (Iron),30,2,80,60,6.2,20,Deep Moss Olive,#4F5D34,79,93,52,4.0,4.0,4.0,87,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Cotton,Tannin + Alum,30,10,80,60,6.0,20,Burnt Amber Gold,#B86B1B,184,107,27,4.0,4.0,4.5,92,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Red Dry Skin,Cotton,Alum (Potash Alum),30,12,80,60,6.0,20,Rosewood Mauve,#8E4E4B,142,78,75,3.5,3.5,4.0,85,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Red Dry Skin,Cotton,Ferrous Sulfate (Iron),30,2,80,60,6.0,20,Forest Sage Green,#41523A,65,82,58,4.0,4.0,4.0,86,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Silk,None (Direct),25,0,75,45,5.8,20,Golden Apricot,#DDA14B,221,161,75,3.5,3.5,4.0,84,Suitable (Mordant Needed),Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Silk,Alum (Potash Alum),25,10,75,45,5.8,20,Radiant Burnt Amber,#CE7A19,206,122,25,4.5,4.0,4.5,95,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Red Dry Skin,Silk,Alum (Potash Alum),25,10,75,45,5.5,20,Plum Copper Rose,#874548,135,69,72,4.0,3.5,4.5,90,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Wool,Alum (Potash Alum),25,12,80,60,5.5,25,Deep Cinnamon Gold,#BD6A17,189,106,23,4.5,4.0,4.5,94,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Wool,Ferrous Sulfate (Iron),25,2,80,60,5.5,25,Dark Olive Pine,#3F4C2A,63,76,42,4.5,4.5,4.0,91,Highly Recommended,Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Linen,Alum (Potash Alum),30,12,80,60,6.2,20,Warm Ochre Bronze,#C1873B,193,135,59,4.0,3.5,4.0,84,Suitable (Mordant Needed),Kitchen & Agricultural Waste
+Onion Peel,Allium cepa,Quercetin & Flavonoids,Yellow Dry Skin,Polyester,Alum (Potash Alum),30,12,90,60,6.2,20,Faint Straw Tint,#E7DFCA,231,223,202,1.5,2.0,2.5,23,Not Recommended,Kitchen & Agricultural Waste
