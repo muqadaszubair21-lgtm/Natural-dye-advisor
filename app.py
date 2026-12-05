@@ -679,11 +679,14 @@ def main() -> None:
     # ------------------------------------------------------------------
     st.divider()
     with st.container(border=True):
-        st.markdown("**:material/policy: Limitations & Responsible Use (CLO 3)**")
-        st.caption(
-            "• **Dataset & Accuracy Limits:** Predictions and RGB shade previews rely on a curated textbook/literature sample dataset (49 trials) rather than live spectrophotometer (CIE L*a*b*) readings; screen HEX colors are approximations.\n"
-            "• **Natural Variability & Bias:** Chromophore yield in turmeric, tea waste, henna, and onion peel varies with harvest season, cultivar, storage age, and water hardness.\n"
-            "• **Chemical Safety & Decision Support:** Metallic mordants (such as Ferrous Sulfate above 3% OWF or aluminum salts) require controlled dosing and proper effluent treatment. Use this app strictly for educational and preliminary lab-dip planning—always verify with physical lab trials and ISO/AATCC fastness testing before bulk dyeing. Zero personal user data is collected or stored."
+        st.subheader(":material/policy: Limitations & Responsible Use (CLO 3)")
+        st.markdown(
+            """
+- **Dataset & Accuracy Limits:** Predictions and RGB shade previews rely on a curated textbook/literature sample dataset (49 trials) rather than live spectrophotometer (`CIE L*a*b*`) readings; screen HEX colors are approximations.
+- **Natural Variability & Bias:** Chromophore yield in turmeric, tea waste, henna, and onion peel varies with harvest season, cultivar, storage age, and water hardness.
+- **Chemical Safety & Effluent Care:** Metallic mordants (such as Ferrous Sulfate above 3% OWF or aluminum salts) require controlled dosing and proper effluent treatment before discharge.
+- **Decision Support & Privacy:** Use this tool strictly for educational and preliminary lab-dip planning—always verify with physical lab trials and ISO/AATCC fastness testing before bulk dyeing. Zero personal user data is collected or stored.
+            """
         )
 
 
